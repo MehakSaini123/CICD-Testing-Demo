@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Test artifacts
+reports/
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
